@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeadPredictor Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="top-bar">
+      <div class="brand">LeadPredictor</div>
+    </header>
+
+    <main class="dashboard">
+      <aside class="controls-panel">
+        <div class="field">
+          <label for="language">Language</label>
+          <select id="language">
+            <option value="en" selected>English</option>
+            <option value="bg">Български</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="currency">Currency</label>
+          <select id="currency">
+            <option value="USD" selected>$ US Dollar</option>
+            <option value="EUR">€ Euro</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="campaignStart">Campaign Start</label>
+          <input type="date" id="campaignStart" value="2026-05-08" />
+        </div>
+
+        <div class="field">
+          <label for="campaignEnd">Campaign End</label>
+          <input type="date" id="campaignEnd" value="2026-11-04" />
+        </div>
+
+        <div class="field">
+          <label for="totalRevenue">Total Revenue</label>
+          <input type="number" id="totalRevenue" value="10000" min="1" step="100" />
+        </div>
+
+        <div class="field">
+          <label for="avgOrderValue">Avg. Order Value</label>
+          <input type="number" id="avgOrderValue" value="1000" min="1" step="50" />
+        </div>
+      </aside>
+
+      <section class="main-panel">
+        <div class="top-grid">
+          <div class="chart-card">
+            <div id="chartArea" class="chart-area"></div>
+          </div>
+
+          <div class="summary-cards">
+            <div class="metric-card">
+              <div class="metric-header">
+                <span>Prospects</span>
+                <span id="prospectsPct">100%</span>
+              </div>
+              <div id="prospectsValue" class="metric-value">125</div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 100%"></div></div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-header">
+                <span>Leads</span>
+                <span id="leadsPct">20%</span>
+              </div>
+              <div id="leadsValue" class="metric-value">25</div>
+              <div class="progress-bar"><div id="leadsBar" class="progress-fill" style="width: 20%"></div></div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-header">
+                <span>Customers</span>
+                <span id="customersPct">8%</span>
+              </div>
+              <div id="customersValue" class="metric-value">10</div>
+              <div class="progress-bar"><div id="customersBar" class="progress-fill" style="width: 8%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rates-card">
+          <div class="slider-group">
+            <label for="leadResponseRate">Lead Response Rate</label>
+            <input type="range" id="leadResponseRate" min="1" max="100" value="40" />
+            <span id="leadResponseRateLabel">40.00%</span>
+          </div>
+
+          <div class="slider-group">
+            <label for="prospectResponseRate">Prospect Response Rate</label>
+            <input type="range" id="prospectResponseRate" min="1" max="100" value="20" />
+            <span id="prospectResponseRateLabel">20.00%</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
