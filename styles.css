@@ -1,0 +1,208 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6fb;
+  color: #1e293b;
+  padding: 24px;
+}
+
+.app {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.top-bar {
+  margin-bottom: 20px;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 310px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.controls-panel,
+.chart-card,
+.metric-card,
+.rates-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0f172a;
+  background: #fff;
+}
+
+.main-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+}
+
+.chart-area {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 8px;
+}
+
+.month-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  align-items: center;
+  gap: 12px;
+}
+
+.month-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.bar-track {
+  position: relative;
+  height: 22px;
+  background: #eef2ff;
+  border-radius: 999px;
+}
+
+.bar-fill {
+  position: relative;
+  height: 100%;
+  background: linear-gradient(90deg, #4f46e5, #6366f1);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: width 0.25s ease;
+}
+
+.tooltip-box {
+  position: absolute;
+  top: -8px;
+  left: calc(100% + 12px);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: nowrap;
+  z-index: 10;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
+}
+
+.summary-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.metric-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.metric-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4f46e5;
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.rates-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.slider-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.slider-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.slider-group span {
+  font-size: 14px;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+@media (max-width: 900px) {
+  .dashboard,
+  .top-grid,
+  .rates-card {
+    grid-template-columns: 1fr;
+  }
+
+  .tooltip-box {
+    left: auto;
+    right: 0;
+    top: 28px;
+  }
+}
